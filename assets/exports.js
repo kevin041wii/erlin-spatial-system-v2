@@ -223,8 +223,11 @@
   function citeHTML() {
     const d = (E.docs || []).find(x => x.corpus === "minpao");
     if (!d) return '<p class="muted">文件目錄裡沒有《臺灣民報》。</p>';
-    return "<p>文本庫的每一段原文都有「複製引用」按鈕。刊名、期號、日期的格式範例（由文件目錄裡第一份《臺灣民報》的 cite 欄位現算）：</p>" +
-      '<p class="ab-cite"><code>' + esc(d.cite) + '</code> <button class="btn" data-copy="' + esc(d.cite) + '">複製這一行</button></p>';
+    // 2026-12-08：第 3 段閱讀器拿掉每段的「複製引用」，改成整篇「參照資訊」＋選取文字浮出（texts.js citeFor），範例跟著用同一個格式。
+    const c = E._texts && E._texts.citeFor ? E._texts.citeFor(d) : d.cite;
+    // 下面這句說明是 Claude Code 擬的草稿：不是成品、待使用者重寫。
+    return "<p>文本庫裡打開一份文件，「文件資訊」最下面有整篇的「參照資訊」，按旁邊的複製鈕就能複製；選取正文的文字，會浮出同樣的框，多帶選取處的原刊頁。格式範例（由文件目錄裡第一份《臺灣民報》的 cite 欄位現算，瀏覽日期是今天）：</p>" +
+      '<p class="ab-cite"><code>' + esc(c) + '</code> <button class="btn" data-copy="' + esc(c) + '">複製這一行</button></p>';
   }
 
   function perfHTML() {
@@ -262,7 +265,8 @@
     init(el) {
       const m = E.data.manifest || {};
       /* 2026-12-08：v2 原型另開公開 repo 上線（https://kevin041wii.github.io/erlin-spatial-system-v2/）。
-       * 「這是什麼」只刪掉「尚未公開部署」，沒加新字；「本機」v1 連結只在本機開（file:// 或 localhost）時顯示，公開站上那個相對路徑是死連結。 */
+       * 「這是什麼」只刪掉「尚未公開部署」，沒加新字；「本機」v1 連結只在本機開（file:// 或 localhost）時顯示，公開站上那個相對路徑是死連結；
+       * 「公開站」那條拿掉「（目前公開站是 v1）」（v2 也有公開站了），沒加新字。 */
       const local = location.protocol === "file:" || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
       el.innerHTML = '<div class="page ab">' +
         "<h2>這是什麼</h2><p>二林蔗農事件官方文本與民間文本的地點比較系統 v2 原型（2026-11-19）。官方文本是《臺灣總督府警察沿革誌》（中譯）與《臺灣日日新報》，民間文本是《臺灣民報》。這是原型，未定案。</p>" +
@@ -270,7 +274,7 @@
         "<h2>限制</h2>" + limitsList(m) +
         "<h2>怎麼引用系統裡的原文</h2>" + citeHTML() +
         '<h2>連到 v1</h2><ul>' + (local ? '<li>本機：<a href="../erlin-system/index.html">../erlin-system/index.html</a></li>' : "") +
-        '<li>公開站：<a href="https://kevin041wii.github.io/erlin-spatial-system/" target="_blank" rel="noopener">https://kevin041wii.github.io/erlin-spatial-system/</a>（目前公開站是 v1）</li></ul>' +
+        '<li>公開站：<a href="https://kevin041wii.github.io/erlin-spatial-system/" target="_blank" rel="noopener">https://kevin041wii.github.io/erlin-spatial-system/</a></li></ul>' +
         '<h2>效能量測</h2><div class="ab-perf"></div></div>';
       copyHandler(el);
       el.addEventListener("click", ev => { if (ev.target.closest(".ab-perf-refresh")) el.querySelector(".ab-perf").innerHTML = perfHTML(); });
