@@ -1,0 +1,1078 @@
+{
+ "type": "FeatureCollection",
+ "name": "erlin-places-d53",
+ "properties": {
+  "version": "d53",
+  "label": "D5.3（DADH 全文，10/02 凍結，34 點）",
+  "crs": "WGS84（EPSG:4326），座標順序 經度,緯度"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21163",
+    "name": "二林/二林庄",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 0.0,
+    "n_official": 63,
+    "n_civil": 224,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "二林": 153,
+     "二林庄": 71,
+     "二林分室": 16,
+     "二林原製酒組合": 8,
+     "二林地方": 4,
+     "二林街": 4,
+     "顏進興蔗畑": 4,
+     "二林庄農村講座": 3,
+     "該講座": 3,
+     "李宅": 3,
+     "該處": 2,
+     "保安醫院": 2,
+     "李應章醫館": 2,
+     "臺中州北斗郡二林庄": 1,
+     "二林駐在所": 1,
+     "二林庄製糖公司駐廠員辦公室": 1,
+     "二林農村講座": 1,
+     "二林方面": 1,
+     "二林林糖駐在所": 1,
+     "蔡淵騰家": 1,
+     "二林分室（警察官吏派出所）": 1,
+     "顏深厚蔗園": 1,
+     "顏進興的畑": 1,
+     "謝熙蔗畑": 1,
+     "李的家裡": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.36011,
+     23.90717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "new_erlin_renhe",
+    "name": "二林仁和宮(二林庄)",
+    "sides": [
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 1.19,
+    "n_official": 4,
+    "n_civil": 0,
+    "coord_source": "維基百科〈二林仁和宮〉座標（現址；使用者 10/02 校對指定另立點）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "二林庄媽祖廟": 2,
+     "該庄媽祖廟": 2
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.367952,
+     23.899201
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21190",
+    "name": "路上厝(沙山庄)",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 2.72,
+    "n_official": 8,
+    "n_civil": 12,
+    "coord_source": "DocuSky TWGIS 1904《臺灣堡圖》地名點 twgis_11928（1920 點與 1901 點同座標、偏西約 1 km，10/02 改）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "路上厝": 8,
+     "路上厝庄": 6,
+     "路上曆方面": 4,
+     "謝氏家廟": 1,
+     "三林路上厝中西火燒厝其他數處": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.337515,
+     23.89403242
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21208",
+    "name": "竹圍子",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 3.06,
+    "n_official": 19,
+    "n_civil": 46,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "二林庄竹圍子": 16,
+     "竹圍仔": 15,
+     "謝財的蔗園": 10,
+     "謝才蔗園": 9,
+     "謝才園": 5,
+     "謝才畑": 4,
+     "謝才田裡": 2,
+     "北斗郡二林竹圍子": 1,
+     "竹圍子": 1,
+     "謝才的蔗園（現場）": 1,
+     "謝才的蔗畑": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.36401,
+     23.87985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21199",
+    "name": "中西(二林庄)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 3.48,
+    "n_official": 0,
+    "n_civil": 7,
+    "coord_source": "DocuSky TWGIS 1904《臺灣堡圖》地名點 twgis_11903（1920 點與 1901 點同座標、落在沙山庄界內，10/02 改）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "中西": 6,
+     "三林路上厝中西火燒厝其他數處": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3493871,
+     23.87740921
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_39071",
+    "name": "五間寮(二林)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 3.66,
+    "n_official": 0,
+    "n_civil": 1,
+    "coord_source": "DocuSky 只有 1999 年點（使用者 10/01 同意上圖並註明）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "五間寮": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3514404,
+     23.87525068
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21214",
+    "name": "火燒厝(二林庄)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 4.23,
+    "n_official": 0,
+    "n_civil": 8,
+    "coord_source": "DocuSky TWGIS 1920–26 大字點",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "火燒厝": 6,
+     "三林路上厝中西火燒厝其他數處": 1,
+     "火燒庄": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3528928,
+     23.8697298
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19711",
+    "name": "沙山庄",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 5.25,
+    "n_official": 14,
+    "n_civil": 9,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "沙山": 5,
+     "沙上庄": 5,
+     "沙山庄": 3,
+     "三林": 3,
+     "砂山庄": 2,
+     "二林庄、沙山庄": 2,
+     "北斗郡砂山庄": 1,
+     "砂山街": 1,
+     "三林路上厝中西火燒厝其他數處": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3498762,
+     23.9534389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19564",
+    "name": "北斗郡",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 6.2,
+    "n_official": 18,
+    "n_civil": 28,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "北斗郡": 25,
+     "北斗郡役所": 11,
+     "北斗": 5,
+     "北斗郡警察課": 2,
+     "北斗部": 1,
+     "臺中州北斗郡": 1,
+     "北斗郡裏": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.41653,
+     23.88601
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21252",
+    "name": "頂山脚(大城庄)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 6.61,
+    "n_official": 0,
+    "n_civil": 14,
+    "coord_source": "DocuSky TWGIS 1920–26 大字點",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "頂山脚": 7,
+     "保正劉見枝處": 7
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3354586,
+     23.8521371
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.75269_120.43488",
+    "name": "九塊厝(竹塘庄)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 6.62,
+    "n_official": 0,
+    "n_civil": 7,
+    "coord_source": "既有點表（8/23–9/28 修正後）；標名 10/02 更正（DocuSky 九塊厝屬竹塘庄）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "九塊厝": 7
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.371,
+     23.8485
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21264",
+    "name": "內新厝(竹塘庄)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 7.71,
+    "n_official": 0,
+    "n_civil": 1,
+    "coord_source": "DocuSky TWGIS 1920–26 大字點",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "臺中州竹塘庄內新厝": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3866777,
+     23.8421817
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19713",
+    "name": "竹塘庄",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 7.75,
+    "n_official": 4,
+    "n_civil": 6,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "竹塘": 6,
+     "竹塘庄": 4
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.40655,
+     23.85193
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19712",
+    "name": "大城庄",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 8.19,
+    "n_official": 6,
+    "n_civil": 24,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "大城庄大城": 8,
+     "大城大道公廟": 8,
+     "大城庄": 7,
+     "大城": 4,
+     "大城の一部": 1,
+     "當地宮廟": 1,
+     "大大城庄": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3054,
+     23.8531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_1702",
+    "name": "潭墘(大城庄)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 8.25,
+    "n_official": 0,
+    "n_civil": 12,
+    "coord_source": "既有點表（8/23–9/28 修正後）；標名 10/01 更正",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "潭墘": 5,
+     "潭墘福安宮": 3,
+     "潭墘庄": 3,
+     "福安宮": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3441,
+     23.8344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_22307",
+    "name": "路口厝(埤頭庄)",
+    "sides": [
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 11.49,
+    "n_official": 2,
+    "n_civil": 0,
+    "coord_source": "DocuSky TWGIS 1920–26 大字點",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "路口厝": 1,
+     "路口厝北斗直轄區方面": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4518558,
+     23.8468673
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.96307_120.48147",
+    "name": "溪湖糖廠",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 13.22,
+    "n_official": 2,
+    "n_civil": 4,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": true,
+    "names": {
+     "明治製糖溪湖工場": 2,
+     "明治溪湖工場": 2,
+     "明治溪湖": 2
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4808,
+     23.9516
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.85300_120.49100",
+    "name": "溪州工場",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 14.61,
+    "n_official": 10,
+    "n_civil": 1,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "溪州工場": 6,
+     "林糖溪州工場": 1,
+     "溪州林糖俱樂部": 1,
+     "會社俱樂部": 1,
+     "林本源製糖溪州工場": 1,
+     "林本源製糖會社工場": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.491,
+     23.853
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19714",
+    "name": "溪州庄",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 18.64,
+    "n_official": 7,
+    "n_civil": 14,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": true,
+    "circle20": true,
+    "names": {
+     "溪州": 13,
+     "溪州庄": 4,
+     "溪洲": 2,
+     "溪湖庄": 2
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.52009,
+     23.82527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21389",
+    "name": "大日本製糖台灣工場(虎尾糖廠)",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 24.02,
+    "n_official": 3,
+    "n_civil": 0,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "虎尾街大日本製糖總公司": 2,
+     "大日本製糖總公司": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4388,
+     23.7035
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "new_xingao_changhua",
+    "name": "新高製糖彰化工場",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 28.66,
+    "n_official": 0,
+    "n_civil": 4,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "新高彰化工場": 2,
+     "新高彰化": 2
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.53165,
+     24.11185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19597",
+    "name": "北港郡",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 36.0,
+    "n_official": 3,
+    "n_civil": 0,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "北港郡": 3
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.23212,
+     23.60534
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.56750_120.30761",
+    "name": "東洋製糖北港製糖所",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 38.25,
+    "n_official": 5,
+    "n_civil": 0,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "北港製糖工場": 2,
+     "北港製糖所": 2,
+     "東津製糖北港工場": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2975,
+     23.568
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19566",
+    "name": "臺中市",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 40.33,
+    "n_official": 0,
+    "n_civil": 2,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "臺中市": 2
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.66996,
+     24.134
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19776",
+    "name": "水林庄",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 40.53,
+    "n_official": 4,
+    "n_civil": 0,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "水林庄": 4
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2276693,
+     23.5634086
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_24.14060_120.68632",
+    "name": "臺中",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 42.09,
+    "n_official": 14,
+    "n_civil": 46,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "臺中地方法院": 26,
+     "臺中法院": 6,
+     "臺中地方法院第二訟廷": 5,
+     "臺中": 4,
+     "臺中警察署": 3,
+     "臺中檢察局": 2,
+     "台中": 2,
+     "臺中醫院": 1,
+     "臺中州警務部": 1,
+     "臺中市郊": 1,
+     "台中地方法院": 1,
+     "臺中地方法院大門口": 1,
+     "臺中地方法院院內": 1,
+     "臺中地方法院門外": 1,
+     "第二訟廷": 1,
+     "臺中地方法院第二訟廷傍聽席前列": 1,
+     "臺中地方法院第二訟廷傍聽席後方": 1,
+     "鄭辯護士之處": 1,
+     "臺中鄭辯護士處": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.68632,
+     24.1406
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.31890_120.26877",
+    "name": "鹽水港製糖岸內工場(岸內製糖所)",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 64.8,
+    "n_official": 3,
+    "n_civil": 0,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "鹽水港製糖岸內工場": 3
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2636,
+     23.3312
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19583",
+    "name": "曾文郡",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 79.45,
+    "n_official": 3,
+    "n_civil": 0,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "曾文郡": 3
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.33026,
+     23.19322
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.18295_120.26864",
+    "name": "明治製糖總爺工場(總爺藝文中心)",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 80.77,
+    "n_official": 1,
+    "n_civil": 0,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "明治製糖總爺工場": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2689,
+     23.1856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "new_xiaolong",
+    "name": "明治製糖蕭壠工場",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 83.55,
+    "n_official": 1,
+    "n_civil": 0,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "明治製糖蕭壠工場": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.17583,
+     23.17506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.33200_120.30100",
+    "name": "台灣製糖車路墘工場(仁德糖廠)",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 108.32,
+    "n_official": 1,
+    "n_civil": 0,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "台灣製糖車路墘工場": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2304,
+     22.9403
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_22.62200_120.39100",
+    "name": "新興製糖",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 142.94,
+    "n_official": 3,
+    "n_civil": 0,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "高雄州鳳山郡大寮庄新興製糖": 2,
+     "新興製糖": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.391,
+     22.622
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19880",
+    "name": "鳳山街",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 143.6,
+    "n_official": 0,
+    "n_civil": 3,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "鳳山": 3
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3473891,
+     22.6157795
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "new_taipei_court",
+    "name": "臺北高等法院(以臺北市點代表)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 172.68,
+    "n_official": 0,
+    "n_civil": 10,
+    "coord_source": "既有點表（8/23–9/28 修正後）",
+    "version": "d53",
+    "event": false,
+    "circle20": false,
+    "names": {
+     "臺北高等法院": 6,
+     "臺北高等法院覆審部": 2,
+     "高等法院": 1,
+     "臺北高等法院上告部": 1
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5197349,
+     25.0464154
+    ]
+   }
+  }
+ ]
+}

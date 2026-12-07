@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>二林蔗農事件：文本與地點（v2 原型）</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="assets/app.css">
+  <link rel="stylesheet" href="assets/map.css">
+  <link rel="stylesheet" href="assets/texts.css">
+  <link rel="stylesheet" href="assets/places.css">
+  <link rel="stylesheet" href="assets/pipeline.css">
+  <link rel="stylesheet" href="assets/exports.css">
+</head>
+<body>
+  <header id="top">
+    <div class="brand">
+      <h1>二林蔗農事件：文本與地點</h1>
+      <p>v2 原型（2026-11-19，未定案）｜官方文本與民間文本的地點比較，以及《臺灣民報》全文庫</p>
+    </div>
+    <nav id="tabs" aria-label="分頁">
+      <button data-tab="map">地圖</button>
+      <button data-tab="texts">文本庫</button>
+      <button data-tab="places">地點</button>
+      <button data-tab="pipeline">流程</button>
+      <button data-tab="data">資料與匯出</button>
+      <button data-tab="about">說明</button>
+    </nav>
+    <label class="version-pick">資料版本
+      <select id="version-select" aria-label="資料版本"></select>
+    </label>
+  </header>
+  <main>
+    <section id="view-map" class="view" data-view="map" aria-label="地圖"></section>
+    <section id="view-texts" class="view" data-view="texts" aria-label="文本庫"></section>
+    <section id="view-places" class="view" data-view="places" aria-label="地點"></section>
+    <section id="view-pipeline" class="view" data-view="pipeline" aria-label="流程"></section>
+    <section id="view-data" class="view" data-view="data" aria-label="資料與匯出"></section>
+    <section id="view-about" class="view" data-view="about" aria-label="說明"></section>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="data/manifest.js"></script>
+  <script src="data/docs.js"></script>
+  <script src="assets/app.js"></script>
+  <script src="assets/map.js"></script>
+  <script src="assets/texts.js"></script>
+  <script src="assets/places.js"></script>
+  <script src="assets/pipeline.js"></script>
+  <script src="assets/exports.js"></script>
+  <script>ERLIN.start();</script>
+</body>
+</html>

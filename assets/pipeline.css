@@ -1,0 +1,21 @@
+/* 「流程」分頁（class 前綴 pp-） */
+.pp .pp-title { margin-top:4px; }
+.pp-flow { display:flex; flex-direction:column; align-items:stretch; max-width:900px; }
+.pp-step { background:var(--panel); border:1px solid var(--rule-strong); border-left:4px solid var(--official); padding:10px 14px; }
+.pp-step h4 { margin:0 0 6px; font-family:var(--serif); font-size:16px; }
+.pp-step dl { margin:0; display:grid; grid-template-columns:1fr; gap:4px; }
+.pp-f { display:grid; grid-template-columns:7em minmax(0,1fr); gap:8px; font-size:var(--ui-sm); }
+.pp-f dt { color:var(--ink-soft); }
+.pp-f dd { margin:0; overflow-wrap:anywhere; }
+.pp-src { margin:1px 0; }
+.pp-arrow { text-align:center; font-size:22px; line-height:26px; color:var(--rule-strong); }
+.pp-cards { display:flex; flex-wrap:wrap; gap:10px; margin:8px 0; }
+.pp-card { background:var(--panel); border:1px solid var(--rule-strong); padding:8px 14px; min-width:130px; }
+.pp-card b { display:block; font-size:22px; font-family:var(--serif); }
+.pp-card span { font-size:var(--ui-sm); color:var(--ink-soft); }
+.pp-table { background:var(--panel); margin:4px 0 10px; }
+.pp-table td, .pp-table th { overflow-wrap:anywhere; }
+.pp-table tfoot td { font-weight:700; border-top:2px solid var(--rule-strong); }
+.pp-pct { color:var(--ink-soft); white-space:nowrap; }
+.pp-sha { text-decoration:underline dotted; }
+@media (max-width:760px) { .pp-f { grid-template-columns:1fr; gap:0; } .pp-f dt { font-weight:700; } }

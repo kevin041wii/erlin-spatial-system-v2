@@ -1,0 +1,15 @@
+/* 「資料與匯出」（dx-）與「說明」（ab-）分頁 */
+.dx-table, .ab-table { background:var(--panel); margin:4px 0 12px; }
+.dx-table td, .dx-table th, .ab-table td, .ab-table th { overflow-wrap:anywhere; }
+.dx-table tfoot td { font-weight:700; border-top:2px solid var(--rule-strong); }
+.dx-sha { text-decoration:underline dotted; }
+.dx-dl { display:inline-block; text-decoration:none; color:var(--ink); white-space:nowrap; }
+.dx-help { background:var(--panel); border:1px solid var(--rule-strong); padding:8px 14px; margin:10px 0; }
+.dx-help summary { cursor:pointer; font-weight:700; }
+.dx-help ol { margin:6px 0; padding-left:22px; }
+.ab-table th { text-align:left; background:var(--paper); }
+.ab-table tbody th { width:14em; font-weight:500; color:var(--ink-soft); position:static; }
+.ab-limits li { margin:6px 0; }
+.ab-cite { background:var(--panel); border-left:3px solid var(--shared); padding:8px 12px; }
+.dx, .ab { line-height:1.6; }
+@media (max-width:760px) { .ab-table tbody th { width:auto; } .dx-table, .ab-table { display:block; overflow-x:auto; } }

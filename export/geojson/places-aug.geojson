@@ -1,0 +1,972 @@
+{
+ "type": "FeatureCollection",
+ "name": "erlin-places-aug",
+ "properties": {
+  "version": "aug",
+  "label": "8 月版（成果發表／v1 系統，27 點）",
+  "crs": "WGS84（EPSG:4326），座標順序 經度,緯度"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21163",
+    "name": "二林/二林庄",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 0.0,
+    "n_official": 9,
+    "n_civil": 142,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true,
+    "notes": [
+     "#32同地異名: 二林庄(twgis_19710)與二林/二林庄(twgis_21163)同為北斗郡二林庄，原文「二林」與「二林庄」互為變體。併入 twgis_21163 而非上位層，因該 key 是本研究距離原點。"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.36011,
+     23.90717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21208",
+    "name": "竹圍子",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 3.06,
+    "n_official": 8,
+    "n_civil": 23,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true,
+    "notes": [
+     "#8補漏: 竹圍仔陳琴/謝才蔗園(原None)已計入grounded dump civil n=23"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.36401,
+     23.87985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19564",
+    "name": "北斗郡",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 6.2,
+    "n_official": 1,
+    "n_civil": 25,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true,
+    "notes": [
+     "#31北斗族: 北斗街(twgis_19706)非最大可對層，17筆全改北斗郡twgis_19564",
+     "#31北斗族: 北斗(ccts點)4筆改北斗郡twgis_19564",
+     "#31北斗族: +2筆(79c11 gap一筆改北斗郡；153c47 gap一筆北斗+溪州雙寫其一)"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.41653,
+     23.88601
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.75269_120.43488",
+    "name": "九塊厝(二林庄南)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 6.62,
+    "n_official": 0,
+    "n_civil": 1,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true,
+    "notes": [
+     "#31: pin更正"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.371,
+     23.8485
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19713",
+    "name": "竹塘庄",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 7.75,
+    "n_official": 0,
+    "n_civil": 4,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true,
+    "notes": [
+     "#31: 竹塘(ccts點)併入竹塘庄twgis_19713(#14併#29)"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.40655,
+     23.85193
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19712",
+    "name": "大城庄",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 8.19,
+    "n_official": 0,
+    "n_civil": 3,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true,
+    "notes": [
+     "#32同地異名: 大城(coord_23.85782)與大城庄(twgis_19712)同為北斗郡大城庄。依最大可對層併入庄級 twgis_19712。"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3054,
+     23.8531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_1702",
+    "name": "潭墘庄(溪州庄內)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 8.25,
+    "n_official": 0,
+    "n_civil": 1,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true,
+    "notes": [
+     "#31: twgis_1702(臺北摆接堡)作廢，改溪州庄內座標"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3441,
+     23.8344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "new_zhutang_school",
+    "name": "竹塘國小",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 8.68,
+    "n_official": 0,
+    "n_civil": 2,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true,
+    "notes": [
+     "#31北斗族: 竹塘公學校2筆(原gap未計座標)→使用者pin竹塘國小，非竹塘庄面"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4288,
+     23.8608
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.96307_120.48147",
+    "name": "溪湖糖廠",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 13.22,
+    "n_official": 2,
+    "n_civil": 1,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true,
+    "notes": [
+     "#31: pin更正"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4808,
+     23.9516
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.85300_120.49100",
+    "name": "溪州工場",
+    "sides": [
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 14.61,
+    "n_official": 5,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true,
+    "notes": [
+     "#31: manual_recon誤值(非庄非廠)，併入coord_23.85300溪州工場"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.491,
+     23.853
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19769",
+    "name": "崙背庄",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 15.66,
+    "n_official": 0,
+    "n_civil": 1,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.28829,
+     23.78262
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19714",
+    "name": "溪州庄",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "event",
+    "dist_km": 18.64,
+    "n_official": 1,
+    "n_civil": 2,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": true,
+    "notes": [
+     "#31: 官方『北斗郡溪湖庄』形近誤，實為溪州庄，併入twgis_19714（溪州庄新增為shared）",
+     "#31北斗族: 153c47(gap) 北斗+溪州雙寫，溪州庄側+1"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.52009,
+     23.82527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_24.07832_120.55025",
+    "name": "彰化郡",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 23.42,
+    "n_official": 0,
+    "n_civil": 3,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false,
+    "notes": [
+     "#31: 原誤對彰化公園作廢，改彰化郡"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.5111,
+     24.0663
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21389",
+    "name": "大日本製糖台灣工場(虎尾糖廠)",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 24.02,
+    "n_official": 1,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false,
+    "notes": [
+     "#31: pin更正",
+     "2026-08-24使用者裁決: civil唯一claim即minpao-143c4農組支部列舉句，拆出roster；官方大日本製糖台灣工場(虎尾糖廠)為獨立句(police-annals)，維持official-only regular"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.4388,
+     23.7035
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_21048",
+    "name": "番子田",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 33.63,
+    "n_official": 0,
+    "n_civil": 3,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.67371,
+     24.00374
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19597",
+    "name": "北港郡",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 36.0,
+    "n_official": 1,
+    "n_civil": 3,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false,
+    "notes": [
+     "#31: 北港(農組)修正為北港郡，與既有twgis_19597(北港郡)同實體，併入"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.23212,
+     23.60534
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.56750_120.30761",
+    "name": "東洋製糖北港製糖所",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 38.25,
+    "n_official": 3,
+    "n_civil": 2,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false,
+    "notes": [
+     "#31: 併#35, 改名東洋製糖北港製糖所",
+     "#31: 東津製糖北港工場(manual_recon)＝#4重複，併入"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2975,
+     23.568
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19566",
+    "name": "臺中市",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 40.33,
+    "n_official": 0,
+    "n_civil": 2,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false,
+    "notes": [
+     "#29三市場: 官方#6(nichinichi-19251023-p06c19)三市場語境拆出臺中市場點；civil twgis_19566(minpao-79c17，腳踏車送證據，與三市場/南投西螺句均無關)維持原點不變"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.66996,
+     24.134
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_24.15000_120.67000",
+    "name": "台中州",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 41.47,
+    "n_official": 1,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.67,
+     24.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_24.14060_120.68632",
+    "name": "臺中",
+    "sides": [
+     "civil",
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 42.09,
+    "n_official": 1,
+    "n_civil": 1,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.68632,
+     24.1406
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.86714_120.58084",
+    "name": "下潭庄(鹿草庄，今嘉義鹿草鄉)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 59.56,
+    "n_official": 0,
+    "n_civil": 1,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false,
+    "notes": [
+     "查核表✗修正：堡圖雲林下潭(23.8671/120.5808)作廢；下潭事件為平行事件"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2733,
+     23.3775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.31890_120.26877",
+    "name": "鹽水港製糖岸內工場(岸內製糖所)",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 64.8,
+    "n_official": 1,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false,
+    "notes": [
+     "#31: pin更正，原『鹽水港』更名『鹽水街』(上位，不立點)"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2636,
+     23.3312
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "twgis_19583",
+    "name": "曾文郡",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 79.45,
+    "n_official": 1,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.33026,
+     23.19322
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.18295_120.26864",
+    "name": "明治製糖總爺工場(總爺藝文中心)",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 80.77,
+    "n_official": 1,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false,
+    "notes": [
+     "#31: pin更正，使用者現場pin"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2689,
+     23.1856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.33200_120.30100",
+    "name": "台灣製糖車路墘工場(仁德糖廠)",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 108.32,
+    "n_official": 1,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false,
+    "notes": [
+     "#31: 原23.332/120.301作廢，改仁德糖廠pin"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2304,
+     22.9403
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_22.62200_120.39100",
+    "name": "新興製糖",
+    "sides": [
+     "official"
+    ],
+    "scope": "background",
+    "dist_km": 142.94,
+    "n_official": 1,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.391,
+     22.622
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_25.21638_121.52405",
+    "name": "板橋",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 165.84,
+    "n_official": 0,
+    "n_civil": 1,
+    "coord_source": "40-place-audit-recompute-data.json final（人工校正）",
+    "version": "aug",
+    "event": false,
+    "notes": [
+     "#31: 三板橋座標作廢，改板橋 25.011/121.462"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.462,
+     25.011
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "market_taichung",
+    "name": "臺中市場(帝國製糖廠臺中營業所)",
+    "sides": [],
+    "scope": "background",
+    "dist_km": 42.46,
+    "n_official": 0,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json market_points",
+    "version": "aug",
+    "event": false,
+    "extra": "市場點（另列，不計入 27 點）"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.6879,
+     24.1442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "market_taipei",
+    "name": "臺北市場(原臺北製糖所倉庫)",
+    "sides": [],
+    "scope": "background",
+    "dist_km": 169.89,
+    "n_official": 0,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json market_points",
+    "version": "aug",
+    "event": false,
+    "extra": "市場點（另列，不計入 27 點）"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.4947,
+     25.0332
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "market_tainan",
+    "name": "臺南市場(臺南驛前,示意)",
+    "sides": [],
+    "scope": "background",
+    "dist_km": 102.47,
+    "n_official": 0,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json market_points",
+    "version": "aug",
+    "event": false,
+    "extra": "市場點（另列，不計入 27 點）"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2015,
+     22.9972
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.15373_120.27937",
+    "name": "曾文(農組支部,minpao-143c4)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 79.45,
+    "n_official": 0,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json roster_points",
+    "version": "aug",
+    "event": false,
+    "extra": "名單點（另列，不計入 27 點）",
+    "notes": [
+     "2026-08-24使用者裁決: minpao-143c4農組支部組列舉句，比照三市場拆出，取消與官方twgis_19583(曾文郡，理事蔡培火出差句，各自獨立)合併"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.3303,
+     23.1932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.48059_120.45054",
+    "name": "嘉義(農組支部,minpao-143c4)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 52.0,
+    "n_official": 0,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json roster_points",
+    "version": "aug",
+    "event": false,
+    "extra": "名單點（另列，不計入 27 點）",
+    "notes": [
+     "2026-08-24使用者裁決: minpao-143c4農組支部組列舉句，比照三市場拆出"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.5238,
+     23.4642
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_23.90936_120.68384",
+    "name": "南投",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 32.91,
+    "n_official": 0,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json roster_points",
+    "version": "aug",
+    "event": false,
+    "extra": "名單點（另列，不計入 27 點）",
+    "notes": [
+     "2026-08-24使用者裁決: 南投臺中西螺(minpao-61c22)同三市場句型，拆出不計regular Jaccard"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.68384,
+     23.90936
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "coord_24.34319_120.64360",
+    "name": "大甲(農組支部,minpao-143c4)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 47.7,
+    "n_official": 0,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json roster_points",
+    "version": "aug",
+    "event": false,
+    "extra": "名單點（另列，不計入 27 點）",
+    "notes": [
+     "2026-08-24使用者裁決: minpao-143c4農組支部組列舉句，比照三市場拆出"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.5866,
+     24.283
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "roster_xiluo",
+    "name": "西螺街",
+    "sides": [
+     "civil"
+    ],
+    "scope": "event",
+    "dist_km": 16.75,
+    "n_official": 0,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json roster_points",
+    "version": "aug",
+    "event": false,
+    "extra": "名單點（另列，不計入 27 點）",
+    "notes": [
+     "2026-08-24: 南投臺中西螺句原漏抽西螺，比照同句裁決歸roster類，非regular新點；民報61c22原句『臺中』亦從未被單獨抽成claim，不影響既有臺中點"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.45,
+     23.7809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "roster_huwei",
+    "name": "虎尾(農組支部,minpao-143c4)",
+    "sides": [
+     "civil"
+    ],
+    "scope": "background",
+    "dist_km": 22.97,
+    "n_official": 0,
+    "n_civil": 0,
+    "coord_source": "40-place-audit-recompute-data.json roster_points",
+    "version": "aug",
+    "event": false,
+    "extra": "名單點（另列，不計入 27 點）",
+    "notes": [
+     "2026-08-24: 與官方twgis_21389(虎尾糖廠)座標相近但語境不同(列舉句vs設施句)，拆出roster類，不與官方點合併為shared"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.42327,
+     23.70888
+    ]
+   }
+  }
+ ]
+}
