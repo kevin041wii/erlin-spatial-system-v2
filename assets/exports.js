@@ -261,12 +261,15 @@
   E.view("about", {
     init(el) {
       const m = E.data.manifest || {};
+      /* 2026-12-08：v2 原型另開公開 repo 上線（https://kevin041wii.github.io/erlin-spatial-system-v2/）。
+       * 「這是什麼」只刪掉「尚未公開部署」，沒加新字；「本機」v1 連結只在本機開（file:// 或 localhost）時顯示，公開站上那個相對路徑是死連結。 */
+      const local = location.protocol === "file:" || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
       el.innerHTML = '<div class="page ab">' +
-        "<h2>這是什麼</h2><p>二林蔗農事件官方文本與民間文本的地點比較系統 v2 原型（2026-11-19）。官方文本是《臺灣總督府警察沿革誌》（中譯）與《臺灣日日新報》，民間文本是《臺灣民報》。這是原型，未定案，尚未公開部署。</p>" +
+        "<h2>這是什麼</h2><p>二林蔗農事件官方文本與民間文本的地點比較系統 v2 原型（2026-11-19）。官方文本是《臺灣總督府警察沿革誌》（中譯）與《臺灣日日新報》，民間文本是《臺灣民報》。這是原型，未定案。</p>" +
         '<h2>兩個資料版本差在哪</h2><div class="ab-versions"><p class="loading">載入…</p></div>' +
         "<h2>限制</h2>" + limitsList(m) +
         "<h2>怎麼引用系統裡的原文</h2>" + citeHTML() +
-        '<h2>連到 v1</h2><ul><li>本機：<a href="../erlin-system/index.html">../erlin-system/index.html</a></li>' +
+        '<h2>連到 v1</h2><ul>' + (local ? '<li>本機：<a href="../erlin-system/index.html">../erlin-system/index.html</a></li>' : "") +
         '<li>公開站：<a href="https://kevin041wii.github.io/erlin-spatial-system/" target="_blank" rel="noopener">https://kevin041wii.github.io/erlin-spatial-system/</a>（目前公開站是 v1）</li></ul>' +
         '<h2>效能量測</h2><div class="ab-perf"></div></div>';
       copyHandler(el);
